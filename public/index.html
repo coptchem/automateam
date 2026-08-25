@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automateam — AI automatizace pro váš byznys</title>
+<meta name="description" content="Navrhujeme a stavíme automatizace, aplikace na míru a mobilní aplikace přesně pro váš byznys.">
+<link rel="icon" type="image/png" href="assets/automateam-favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="header" id="header">
+  <div class="header-inner">
+    <img src="assets/automateam-logo.png" alt="Automateam" class="header-logo">
+    <div class="header-right">
+      <div class="lang-switch">
+        <button type="button" id="lang-en">EN</button>
+        <span class="lang-sep">|</span>
+        <button type="button" id="lang-cz">CZ</button>
+      </div>
+      <a href="#kontakt" class="btn-header" data-i18n="kontakt">Kontakt</a>
+    </div>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="hero-glow"></div>
+  <canvas id="hero-canvas" class="hero-canvas"></canvas>
+  <div class="hero-content">
+    <img src="assets/automateam-logo.png" alt="Automateam" class="hero-logo">
+    <p class="hero-tagline" data-i18n="tagline">Využijte naplno potenciál Automatizace.</p>
+  </div>
+</section>
+
+<section class="claim">
+  <h1>
+    <span class="claim-line" data-i18n="claim1">Vytvoříme automatizaci</span>
+    <span class="claim-line"><span data-i18n="claim2">pro vaše podnikání</span><span class="claim-dot">.</span></span>
+  </h1>
+  <p class="claim-sub" data-i18n="claimSub">Navrhujeme a stavíme systémy přesně pro váš byznys.</p>
+  <div class="claim-cta">
+    <a href="#kontakt" class="btn-cta" data-i18n="cta">Úvodní konzultace zdarma</a>
+  </div>
+</section>
+
+<section class="save-time">
+  <div class="save-time-grid">
+    <img src="assets/automateam-tools.png" alt="Nástroje, se kterými pracujeme" class="save-time-img">
+    <div>
+      <h2 data-i18n="saveTime">Šetříme čas</h2>
+      <div class="features">
+        <p><strong data-i18n="f1t">Workflows.</strong> <span data-i18n="f1b">Nastavíme procesy, které běží bez vás. Vy řešíte byznys, ne rutinu.</span></p>
+        <p><strong data-i18n="f2t">Aplikace na míru.</strong> <span data-i18n="f2b">Umíme spojit nesourodé aplikace nebo postavit nový systém přesně podle Vašich potřeb.</span></p>
+        <p><strong data-i18n="f3t">Mobilní aplikace.</strong> <span data-i18n="f3b">iOS a Android aplikace pro zákazníky nebo pro Váš interní tým.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="contact">
+  <div class="contact-grid">
+    <div class="person">
+      <img src="assets/ondrej-meier.png" alt="Ondřej Meier" class="person-photo">
+      <h3>Ondřej Meier</h3>
+      <p class="person-role">Business Automation Lead</p>
+      <p class="person-bio" data-i18n="bio1">Více než 10 let spojuji byznys s techologií. V Automateam navrhuji automatizační strategie a starám se o to, aby Inteligence skutečně pracovala a pomáhala.</p>
+      <div class="person-links">
+        <a href="mailto:ondrej@ondrejmeier.cz" class="person-email">ondrej@ondrejmeier.cz</a>
+        <a href="tel:+420739273337" class="person-phone">+420 739 273 337</a>
+      </div>
+    </div>
+    <div class="person">
+      <img src="assets/jan-kopecky.png" alt="Jan Kopecký" class="person-photo">
+      <h3>Jan Kopecký</h3>
+      <p class="person-role">Senior Developer</p>
+      <p class="person-bio" data-i18n="bio2">V Automateam mám na starosti především kód. Zaměřuji se na vývoj a nezáleží, zda se jedná o web, mobilní aplikaci nebo CRM na míru.</p>
+      <div class="person-links">
+        <a href="mailto:kopecky@automateam.cz" class="person-email">kopecky@automateam.cz</a>
+        <a href="tel:+420702186995" class="person-phone">+420 702 186 995</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid" id="at-footer-grid">
+    <a href="#" id="footer-logo" class="footer-logo-link"><img src="assets/automateam-logo.png" alt="Automateam" class="footer-logo"></a>
+    <div class="footer-center">
+      <a href="zasady-ochrany-osobnich-udaju.html" data-i18n="privacy">Zásady ochrany osobních údajů</a>
+      <a href="zasady-cookies.html">Cookies</a>
+    </div>
+    <div class="footer-right">
+      <a href="#" id="manage-consent" data-i18n="manage">Spravovat souhlas</a>
+      <span class="footer-copy">© 2025 Automateam</span>
+    </div>
+  </div>
+  <p class="footer-address">Automateam s.r.o., Náchodská 24, Poříčí, 541 03 Trutnov, IČO: 23453869</p>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner" hidden>
+  <button type="button" class="cookie-close" id="cookie-close" aria-label="Zavřít">✕</button>
+  <div class="cookie-logo-wrap">
+    <img src="assets/automateam-logo.png" alt="Automateam" class="cookie-logo">
+  </div>
+  <p class="cookie-text" data-i18n="cookieText">Abychom poskytli co nejlepší služby, používáme k ukládání a/nebo přístupu k informacím o zařízení, technologie jako jsou soubory cookies. Souhlas s těmito technologiemi nám umožní zpracovávat údaje, jako je chování při procházení nebo jedinečná ID na tomto webu. Nesouhlas nebo odvolání souhlasu může nepříznivě ovlivnit určité vlastnosti a funkce.</p>
+  <div class="cookie-prefs" id="cookie-prefs" hidden>
+    <div class="cookie-prefs-row">
+      <span class="cookie-prefs-label" data-i18n="functional">Funkční</span>
+      <button type="button" class="cookie-func-toggle" id="cookie-func-toggle">
+        <span class="cookie-always" data-i18n="always">Vždy aktivní</span>
+        <span class="cookie-arrow" id="cookie-arrow">˅</span>
+      </button>
+    </div>
+    <p class="cookie-func-desc" id="cookie-func-desc" data-i18n="funcDesc" hidden>Technické uložení nebo přístup je nezbytně nutný pro legitimní účel umožnění použití konkrétní služby, kterou si odběratel nebo uživatel výslovně vyžádal, nebo pouze za účelem provedení přenosu sdělení prostřednictvím sítě elektronických komunikací.</p>
+  </div>
+  <div class="cookie-buttons">
+    <button type="button" class="cookie-btn cookie-btn-accept" id="cookie-accept" data-i18n="accept">Přijmout</button>
+    <button type="button" class="cookie-btn cookie-btn-light" id="cookie-decline" data-i18n="decline">Odmítnout</button>
+    <button type="button" class="cookie-btn cookie-btn-save" id="cookie-save" data-i18n="savePrefs" hidden>Uložit</button>
+    <button type="button" class="cookie-btn cookie-btn-light" id="cookie-open-prefs" data-i18n="prefs">Předvolby</button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

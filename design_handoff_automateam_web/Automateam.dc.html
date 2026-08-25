@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Automateam — AI automatizace pro váš byznys</title>
+<link rel="stylesheet" href="_ds/modernist-abf47f74-eb81-4e66-bb95-6ec4c8a978be/styles.css">
+<script src="_ds/modernist-abf47f74-eb81-4e66-bb95-6ec4c8a978be/_ds_bundle.js"></script>
+<style>
+:root{
+  --color-bg:#ffffff;
+  --color-accent:#7c2bd9; --color-accent-2:#7c2bd9;
+  --color-accent-100:#f5edfc; --color-accent-200:#e9d8f9; --color-accent-300:#cfaaf0;
+  --color-accent-400:#a96ee4; --color-accent-500:#7c2bd9; --color-accent-600:#651fb4;
+  --color-accent-700:#521691; --color-accent-800:#3c0f6b; --color-accent-900:#280a47;
+}
+html{scroll-behavior:smooth;scroll-padding-top:90px;}
+@keyframes at-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@media (max-width:680px){
+  #at-footer-grid{grid-template-columns:1fr !important;gap:28px !important;}
+  #at-footer-grid > *{text-align:left !important;justify-self:start !important;}
+}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto;}}
+body{margin:0;text-wrap:pretty;background:#ffffff;}
+a{color:#7c2bd9;}
+a:hover{color:#651fb4;}
+</style>
+</helmet>
+<div data-screen-label="Automateam web" style="min-height:100vh;background:#ffffff;color:#241f2e;font-family:var(--font-body)">
+
+  <div style="position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,0.92);backdrop-filter:blur(10px);box-shadow:0 1px 12px rgba(40,10,71,0.08);transform:{{ headerShift }};transition:transform 0.3s ease">
+    <div style="max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+      <img src="uploads/automateam-logo.png" alt="Automateam" style="height:30px;display:block">
+      <div style="display:flex;align-items:center;gap:20px">
+        <div style="display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600">
+          <button onClick="{{ setEn }}" style="border:none;background:none;cursor:pointer;padding:2px;font-size:14px;font-weight:600;font-family:inherit;color:{{ enColor }}">EN</button>
+          <span style="color:#c9c2d6">|</span>
+          <button onClick="{{ setCz }}" style="border:none;background:none;cursor:pointer;padding:2px;font-size:14px;font-weight:600;font-family:inherit;color:{{ czColor }}">CZ</button>
+        </div>
+        <a href="#kontakt" style="text-decoration:none;color:#ffffff;background:#7c2bd9;padding:10px 26px;border-radius:10px;font-weight:600;font-size:15px" style-hover="background:#651fb4;color:#ffffff">{{ t_kontakt }}</a>
+      </div>
+    </div>
+  </div>
+
+  <section style="position:relative;overflow:hidden;background:linear-gradient(115deg, #1c0930 0%, #3d0d5e 38%, #6d1585 62%, #2a0a45 100%)">
+    <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:640px;height:420px;border-radius:50%;background:radial-gradient(ellipse, rgba(140,60,220,0.4), transparent 70%);filter:blur(14px)"></div>
+    <canvas ref="{{ canvasRef }}" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></canvas>
+    <div style="position:relative;max-width:1100px;margin:0 auto;padding:130px 24px;text-align:center">
+      <img src="uploads/automateam-logo.png" alt="Automateam" style="height:clamp(52px, 7vw, 84px);display:inline-block;animation:at-float 5s ease-in-out infinite;filter:brightness(1.5) saturate(1.1) drop-shadow(0 0 26px rgba(160,80,255,0.55))">
+      <p style="font-size:clamp(17px, 2vw, 21px);line-height:1.6;color:#e4d5f7;margin:30px auto 0;max-width:44ch">{{ t_tagline }}</p>
+    </div>
+  </section>
+
+  <section style="max-width:1100px;margin:0 auto;padding:104px 24px 24px;text-align:center">
+    <h1 style="font-family:var(--font-heading);font-weight:800;font-size:clamp(36px, 5vw, 60px);line-height:1.08;letter-spacing:-0.02em;color:#521691;margin:0">
+      <span style="display:block">{{ t_claim1 }}</span>
+      <span style="display:block">{{ t_claim2 }}<span style="color:#00c300">.</span></span>
+    </h1>
+    <p style="font-size:19px;line-height:30px;color:#4a4456;max-width:46ch;margin:24px auto 0">{{ t_claimSub }}</p>
+    <div style="margin-top:36px">
+      <a href="#kontakt" style="display:inline-block;text-decoration:none;color:#ffffff;background:#7c2bd9;padding:14px 38px;border-radius:10px;font-weight:600;font-size:16px;box-shadow:0 6px 24px rgba(124,43,217,0.35)" style-hover="background:#651fb4;color:#ffffff">{{ t_cta }}</a>
+    </div>
+  </section>
+
+  <section style="max-width:1200px;margin:0 auto;padding:96px 24px 80px">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));gap:48px clamp(48px, 7vw, 110px);align-items:center">
+      <img src="uploads/automateam-tools.png" alt="Nástroje, se kterými pracujeme" style="width:100%;max-width:440px;display:block;justify-self:center">
+      <div>
+        <h2 style="font-family:var(--font-heading);font-weight:800;font-size:clamp(32px, 3.6vw, 46px);line-height:1.1;letter-spacing:-0.015em;color:#521691;margin:0 0 28px">{{ t_saveTime }}</h2>
+        <div style="display:flex;flex-direction:column;gap:24px">
+          <p style="font-size:17px;line-height:28px;margin:0"><strong style="color:#521691">{{ t_f1t }}</strong> {{ t_f1b }}</p>
+          <p style="font-size:17px;line-height:28px;margin:0"><strong style="color:#521691">{{ t_f2t }}</strong> {{ t_f2b }}</p>
+          <p style="font-size:17px;line-height:28px;margin:0"><strong style="color:#521691">{{ t_f3t }}</strong> {{ t_f3b }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" style="max-width:900px;margin:0 auto;padding:48px 24px 120px">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));gap:64px clamp(48px, 7vw, 110px);justify-items:center">
+      <div style="display:flex;flex-direction:column">
+        <img src="uploads/ondrej-meier.png" alt="Ondřej Meier" style="width:100%;max-width:342px;aspect-ratio:1;object-fit:cover;display:block">
+        <h3 style="font-family:var(--font-heading);font-weight:800;font-size:30px;letter-spacing:-0.01em;color:#521691;margin:26px 0 8px">Ondřej Meier</h3>
+        <p style="font-size:15px;color:#6f6880;margin:0 0 18px">Business Automation Lead</p>
+        <p style="font-size:16px;line-height:27px;margin:0;max-width:48ch">{{ t_bio1 }}</p>
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:22px;font-size:16px;line-height:24px">
+          <a href="mailto:ondrej@ondrejmeier.cz" style="font-weight:600">ondrej@ondrejmeier.cz</a>
+          <a href="tel:+420739273337" style="text-decoration:none;color:#241f2e">+420 739 273 337</a>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column">
+        <img src="uploads/jan-kopecky.png" alt="Jan Kopecký" style="width:100%;max-width:342px;aspect-ratio:1;object-fit:cover;display:block">
+        <h3 style="font-family:var(--font-heading);font-weight:800;font-size:30px;letter-spacing:-0.01em;color:#521691;margin:26px 0 8px">Jan Kopecký</h3>
+        <p style="font-size:15px;color:#6f6880;margin:0 0 18px">Senior Developer</p>
+        <p style="font-size:16px;line-height:27px;margin:0;max-width:48ch">{{ t_bio2 }}</p>
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:22px;font-size:16px;line-height:24px">
+          <a href="mailto:kopecky@automateam.cz" style="font-weight:600">kopecky@automateam.cz</a>
+          <a href="tel:+420702186995" style="text-decoration:none;color:#241f2e">+420 702 186 995</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="position:relative;background:linear-gradient(120deg, #170a33 0%, #2a1152 60%, #3b1266 100%);color:#e9ddfa">
+    <div id="at-footer-grid" style="max-width:1200px;margin:0 auto;padding:56px 24px 20px;display:grid;grid-template-columns:1fr auto 1fr;gap:40px;align-items:end">
+      <a href="#" onClick="{{ scrollTop }}" style="display:block;align-self:end;margin-bottom:2px"><img src="uploads/automateam-logo.png" alt="Automateam" style="height:28px;display:block;filter:brightness(1.5) saturate(1.1)"></a>
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:15px;text-align:center">
+        <a href="zasady-ochrany-osobnich-udaju.dc.html" style="color:#e9ddfa;text-decoration:none" style-hover="color:#ffffff;text-decoration:underline">{{ t_privacy }}</a>
+        <a href="zasady-cookies.dc.html" style="color:#e9ddfa;text-decoration:none" style-hover="color:#ffffff;text-decoration:underline">Cookies</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:15px;text-align:right;justify-self:end;align-self:end">
+        <a href="#" onClick="{{ openCookies }}" style="color:#e9ddfa;text-decoration:none" style-hover="color:#ffffff;text-decoration:underline">{{ t_manage }}</a>
+        <span style="color:#b7a3d9;font-size:13.5px">© 2025 Automateam</span>
+      </div>
+    </div>
+    <p style="max-width:1200px;margin:0 auto;padding:0 24px 40px;font-size:13px;color:#9d87c4;text-align:center">Automateam s.r.o., Náchodská 24, Poříčí, 541 03 Trutnov, IČO: 23453869</p>
+  </footer>
+
+  <sc-if value="{{ cookieOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position:fixed;right:24px;bottom:24px;z-index:200;width:min(400px, calc(100vw - 48px));background:#ffffff;border-radius:14px;box-shadow:0 12px 50px rgba(23,10,51,0.3);padding:24px;box-sizing:border-box">
+      <button onClick="{{ closeCookies }}" style="position:absolute;top:12px;right:12px;border:none;background:none;cursor:pointer;font-size:18px;line-height:1;color:#241f2e;padding:4px">✕</button>
+      <div style="margin-bottom:14px">
+        <img src="uploads/automateam-logo.png" alt="Automateam" style="height:24px;display:block">
+      </div>
+      <p style="font-size:13px;line-height:20px;color:#4a4456;margin:0 0 16px">{{ t_cookieText }}</p>
+      <sc-if value="{{ prefsMode }}" hint-placeholder-val="{{ false }}">
+        <div style="border-top:1px solid #e8e3f1;border-bottom:1px solid #e8e3f1;padding:12px 0;margin-bottom:16px">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+            <span style="font-size:14px;color:#241f2e">{{ t_functional }}</span>
+            <button onClick="{{ toggleFunkcni }}" style="display:flex;align-items:center;gap:8px;border:none;background:none;cursor:pointer;padding:0">
+              <span style="font-size:13px;color:#00a800">{{ t_always }}</span>
+              <span style="font-size:12px;color:#241f2e;border:1.5px solid #241f2e;border-radius:3px;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;line-height:1">{{ funkcniArrow }}</span>
+            </button>
+          </div>
+          <sc-if value="{{ funkcniOpen }}" hint-placeholder-val="{{ false }}">
+            <p style="font-size:12.5px;line-height:19px;color:#4a4456;background:#f6f4fa;border-radius:8px;padding:12px 14px;margin:12px 0 0">{{ t_funcDesc }}</p>
+          </sc-if>
+        </div>
+      </sc-if>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button onClick="{{ acceptCookies }}" style="flex:1;min-width:100px;border:none;background:#7c2bd9;color:#ffffff;font-weight:600;font-size:14px;padding:11px 16px;border-radius:8px;cursor:pointer" style-hover="background:#651fb4">{{ t_accept }}</button>
+        <button onClick="{{ declineCookies }}" style="flex:1;min-width:100px;border:1px solid #ddd6e8;background:#f6f4fa;color:#241f2e;font-size:14px;padding:11px 16px;border-radius:8px;cursor:pointer" style-hover="background:#ece7f5">{{ t_decline }}</button>
+        <sc-if value="{{ prefsMode }}" hint-placeholder-val="{{ false }}">
+          <button onClick="{{ savePrefs }}" style="flex:1;min-width:100px;border:1px solid #ddd6e8;background:#ffffff;color:#241f2e;font-size:14px;padding:11px 16px;border-radius:8px;cursor:pointer" style-hover="background:#f6f4fa">{{ t_savePrefs }}</button>
+        </sc-if>
+        <sc-if value="{{ basicMode }}" hint-placeholder-val="{{ true }}">
+          <button onClick="{{ openPrefs }}" style="flex:1;min-width:100px;border:1px solid #ddd6e8;background:#f6f4fa;color:#241f2e;font-size:14px;padding:11px 16px;border-radius:8px;cursor:pointer" style-hover="background:#ece7f5">{{ t_prefs }}</button>
+        </sc-if>
+      </div>
+    </div>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;animace&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Hero animace&quot;},&quot;rychlost&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0.4,&quot;max&quot;:2,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Hero animace&quot;}}">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.canvasRef = React.createRef();
+    this.shapes = [];
+    let consented = false, lang = 'cz';
+    try {
+      consented = !!localStorage.getItem('at_cookie_consent');
+      lang = localStorage.getItem('at_lang') || 'cz';
+    } catch (e) {}
+    this.state = { cookieOpen: !consented, prefsMode: false, funkcniOpen: false, lang, scrolled: false };
+    this.tr = {
+      cz: {
+        kontakt: 'Kontakt',
+        tagline: 'Využijte naplno potenciál Automatizace.',
+        claim1: 'Vytvoříme automatizaci', claim2: 'pro vaše podnikání',
+        claimSub: 'Navrhujeme a stavíme systémy přesně pro váš byznys.',
+        cta: 'Úvodní konzultace zdarma',
+        saveTime: 'Šetříme čas',
+        f1t: 'Workflows.', f1b: 'Nastavíme procesy, které běží bez vás. Vy řešíte byznys, ne rutinu.',
+        f2t: 'Aplikace na míru.', f2b: 'Umíme spojit nesourodé aplikace nebo postavit nový systém přesně podle Vašich potřeb.',
+        f3t: 'Mobilní aplikace.', f3b: 'iOS a Android aplikace pro zákazníky nebo pro Váš interní tým.',
+        bio1: 'Více než 10 let spojuji byznys s techologií. V Automateam navrhuji automatizační strategie a starám se o to, aby Inteligence skutečně pracovala a pomáhala.',
+        bio2: 'V Automateam mám na starosti především kód. Zaměřuji se na vývoj a nezáleží, zda se jedná o web, mobilní aplikaci nebo CRM na míru.',
+        privacy: 'Zásady ochrany osobních údajů', manage: 'Spravovat souhlas',
+        cookieText: 'Abychom poskytli co nejlepší služby, používáme k ukládání a/nebo přístupu k informacím o zařízení, technologie jako jsou soubory cookies. Souhlas s těmito technologiemi nám umožní zpracovávat údaje, jako je chování při procházení nebo jedinečná ID na tomto webu. Nesouhlas nebo odvolání souhlasu může nepříznivě ovlivnit určité vlastnosti a funkce.',
+        accept: 'Přijmout', decline: 'Odmítnout', prefs: 'Předvolby', savePrefs: 'Uložit',
+        functional: 'Funkční', always: 'Vždy aktivní',
+        funcDesc: 'Technické uložení nebo přístup je nezbytně nutný pro legitimní účel umožnění použití konkrétní služby, kterou si odběratel nebo uživatel výslovně vyžádal, nebo pouze za účelem provedení přenosu sdělení prostřednictvím sítě elektronických komunikací.',
+      },
+      en: {
+        kontakt: 'Contact',
+        tagline: 'Unlock the full potential of Automation.',
+        claim1: 'We build automation', claim2: 'for your business',
+        claimSub: 'We design and build systems tailored to your business.',
+        cta: 'Free initial consultation',
+        saveTime: 'We save your time',
+        f1t: 'Workflows.', f1b: 'We set up processes that run without you. You focus on business, not routine.',
+        f2t: 'Custom applications.', f2b: 'We can connect disparate applications or build a new system exactly to your needs.',
+        f3t: 'Mobile apps.', f3b: 'iOS and Android apps for your customers or your internal team.',
+        bio1: 'For more than 10 years I have been connecting business with technology. At Automateam I design automation strategies and make sure Intelligence truly works and helps.',
+        bio2: 'At Automateam I am mainly responsible for code. I focus on development, whether it is a web, a mobile app or a custom CRM.',
+        privacy: 'Privacy Policy', manage: 'Manage consent',
+        cookieText: 'To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behaviour or unique IDs on this site. Not consenting or withdrawing consent may adversely affect certain features and functions.',
+        accept: 'Accept', decline: 'Decline', prefs: 'Preferences', savePrefs: 'Save',
+        functional: 'Functional', always: 'Always active',
+        funcDesc: 'The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.',
+      },
+    };
+  }
+  componentDidMount() {
+    this._resize = () => this.initShapes();
+    window.addEventListener('resize', this._resize);
+    this._scroll = () => {
+      const scrolled = window.scrollY > 10;
+      if (scrolled !== this.state.scrolled) this.setState({ scrolled });
+    };
+    window.addEventListener('scroll', this._scroll, { passive: true });
+    this._scroll();
+    this.initShapes();
+    const tick = () => {
+      if (!this.W && this.canvasRef.current) this.initShapes();
+      this.draw();
+      this._raf = requestAnimationFrame(tick);
+    };
+    this._raf = requestAnimationFrame(tick);
+  }
+  componentWillUnmount() {
+    cancelAnimationFrame(this._raf);
+    window.removeEventListener('resize', this._resize);
+    window.removeEventListener('scroll', this._scroll);
+  }
+  initShapes() {
+    const cv = this.canvasRef.current;
+    if (!cv || !cv.parentElement) return;
+    const r = cv.parentElement.getBoundingClientRect();
+    const dpr = window.devicePixelRatio || 1;
+    cv.width = Math.round(r.width * dpr);
+    cv.height = Math.round(r.height * dpr);
+    this.W = r.width; this.H = r.height; this.dpr = dpr;
+    this.gap = 72;
+    this.cols = Math.ceil(this.W / this.gap) + 1;
+    this.rows = Math.ceil(this.H / this.gap) + 1;
+    const n = Math.max(6, Math.round(this.W / 160));
+    this.shapes = Array.from({ length: n }, () => this.newPulse());
+  }
+  newPulse() {
+    const horiz = Math.random() < 0.5;
+    const colors = ['rgba(180,120,255,ALPHA)', 'rgba(110,160,255,ALPHA)', 'rgba(230,110,215,ALPHA)'];
+    return {
+      horiz,
+      line: Math.floor(Math.random() * (horiz ? this.rows : this.cols)),
+      pos: Math.random() * (horiz ? this.W : this.H),
+      dir: Math.random() < 0.5 ? 1 : -1,
+      v: 0.5 + Math.random() * 0.9,
+      trail: 60 + Math.random() * 100,
+      c: colors[Math.floor(Math.random() * colors.length)],
+    };
+  }
+  draw() {
+    const cv = this.canvasRef.current;
+    if (!cv || !this.W) return;
+    const ctx = cv.getContext('2d');
+    ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
+    ctx.clearRect(0, 0, this.W, this.H);
+    const g = this.gap;
+    ctx.strokeStyle = 'rgba(255,255,255,0.05)';
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    for (let x = 0; x <= this.W; x += g) { ctx.moveTo(x + 0.5, 0); ctx.lineTo(x + 0.5, this.H); }
+    for (let y = 0; y <= this.H; y += g) { ctx.moveTo(0, y + 0.5); ctx.lineTo(this.W, y + 0.5); }
+    ctx.stroke();
+    ctx.fillStyle = 'rgba(255,255,255,0.07)';
+    for (let x = 0; x <= this.W; x += g) for (let y = 0; y <= this.H; y += g) {
+      ctx.fillRect(x - 1, y - 1, 2, 2);
+    }
+    const on = this.props.animace ?? true;
+    const speed = this.props.rychlost ?? 1;
+    for (let i = 0; i < this.shapes.length; i++) {
+      const p = this.shapes[i];
+      if (on) {
+        p.pos += p.v * p.dir * speed;
+        const limit = p.horiz ? this.W : this.H;
+        if (p.pos < -p.trail - 20 || p.pos > limit + p.trail + 20) this.shapes[i] = this.newPulse();
+      }
+      const fixed = p.line * this.gap;
+      const x0 = p.horiz ? p.pos : fixed;
+      const y0 = p.horiz ? fixed : p.pos;
+      const tx = p.horiz ? p.pos - p.dir * p.trail : fixed;
+      const ty = p.horiz ? fixed : p.pos - p.dir * p.trail;
+      const grad = ctx.createLinearGradient(x0, y0, tx, ty);
+      grad.addColorStop(0, p.c.replace('ALPHA', '0.8'));
+      grad.addColorStop(1, p.c.replace('ALPHA', '0'));
+      ctx.strokeStyle = grad;
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.moveTo(x0, y0);
+      ctx.lineTo(tx, ty);
+      ctx.stroke();
+      ctx.fillStyle = p.c.replace('ALPHA', '0.95');
+      ctx.shadowColor = p.c.replace('ALPHA', '0.9');
+      ctx.shadowBlur = 7;
+      ctx.beginPath();
+      ctx.arc(x0, y0, 2.2, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.shadowBlur = 0;
+    }
+  }
+  setConsent(val) {
+    try { localStorage.setItem('at_cookie_consent', val); } catch (e) {}
+    this.setState({ cookieOpen: false, prefsMode: false, funkcniOpen: false });
+  }
+  setLang(lang) {
+    try { localStorage.setItem('at_lang', lang); } catch (e) {}
+    this.setState({ lang });
+  }
+  renderVals() {
+    const t = this.tr[this.state.lang] || this.tr.cz;
+    const tv = {};
+    for (const k in t) tv['t_' + k] = t[k];
+    return {
+      ...tv,
+      headerShift: this.state.scrolled ? 'translateY(0)' : 'translateY(-110%)',
+      enColor: this.state.lang === 'en' ? '#7c2bd9' : '#9a93a8',
+      czColor: this.state.lang === 'cz' ? '#7c2bd9' : '#9a93a8',
+      setEn: () => this.setLang('en'),
+      setCz: () => this.setLang('cz'),
+      canvasRef: this.canvasRef,
+      cookieOpen: this.state.cookieOpen,
+      prefsMode: this.state.prefsMode,
+      basicMode: !this.state.prefsMode,
+      funkcniOpen: this.state.funkcniOpen,
+      funkcniArrow: this.state.funkcniOpen ? '˄' : '˅',
+      openCookies: (e) => { e.preventDefault(); this.setState({ cookieOpen: true, prefsMode: false, funkcniOpen: false }); },
+      closeCookies: () => this.setState({ cookieOpen: false, prefsMode: false, funkcniOpen: false }),
+      openPrefs: () => this.setState({ prefsMode: true }),
+      scrollTop: (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); },
+      toggleFunkcni: () => this.setState(s => ({ funkcniOpen: !s.funkcniOpen })),
+      acceptCookies: () => this.setConsent('accepted'),
+      declineCookies: () => this.setConsent('declined'),
+      savePrefs: () => this.setConsent('necessary'),
+    };
+  }
+}
+</script>
+</body>
+</html>
