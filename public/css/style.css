@@ -165,6 +165,11 @@ a:hover{color:var(--color-accent-hover);}
   display:block;
   justify-self:center;
 }
+@media (max-width:680px){
+  /* Na mobilu obrázek skrýváme - spolu s loading="lazy" se vůbec nestahuje */
+  .save-time-img{display:none;}
+  .save-time-grid{gap:0;}
+}
 .save-time h2{
   font-weight:800;
   font-size:clamp(32px, 3.6vw, 46px);
