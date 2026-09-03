@@ -24,7 +24,7 @@
     en: {
       kontakt: 'Contact',
       tagline: 'Unlock the full potential of Automation.',
-      claim1: 'We build automation', claim2: 'for your business',
+      claim1: 'Automation', claim2: 'that works for your business',
       claimSub: 'We design and build systems tailored to your business.',
       cta: 'Free initial consultation',
       saveTime: 'We save your time',
