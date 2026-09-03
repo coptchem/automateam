@@ -43,7 +43,7 @@ Radius: tlačítka **10px**, cookie banner 14px, cookie tlačítka 8px. Stín CT
 - **Canvas animace** (celá plocha hero, pointer-events none): mřížka 72px (linky `rgba(255,255,255,0.05)`, 2×2px tečky v uzlech `rgba(255,255,255,0.07)`) + světelné pulzy klouzající po linkách. Pulz = tečka r 2.2px se stopou (linear gradient do průhledna, délka 60–160px), shadowBlur 7. Počet ≈ šířka/160, min 6. Barvy: `rgba(180,120,255,α)`, `rgba(110,160,255,α)`, `rgba(230,110,215,α)`. Rychlost 0.5–1.4 px/frame; po opuštění plochy respawn. Respektuj `prefers-reduced-motion`.
 
 **Sekce claim** — bílé pozadí, centrovaná, padding 104px 24px 24px:
-- H1 `#521691` + zelená tečka: CZ „Vytvoříme automatizaci / pro Vaše podnikání." / EN „We build automation / for your business."
+- H1 `#521691` + zelená tečka: CZ „Vytvoříme automatizaci / pro Vaše podnikání." / EN „Automation / that works for your business."
 - Podtitul (`#4a4456`, 19px): CZ „Navrhujeme a stavíme systémy přesně pro váš byznys." / EN „We design and build systems tailored to your business."
 - CTA fialové tlačítko (padding 14px 38px, radius 10px, kotva `#kontakt`): CZ „Úvodní konzultace zdarma" / EN „Free initial consultation"
 
