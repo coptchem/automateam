@@ -1,0 +1,23 @@
+# Automateam
+
+> Automateam s.r.o. je česká firma, která navrhuje a staví AI automatizace, automatizovaná workflow, aplikace na míru (včetně CRM) a mobilní aplikace pro iOS a Android. Úvodní konzultace je zdarma.
+
+## Služby
+
+- Automatizace procesů: automatizace firemních procesů, aby rutina běžela bez lidí.
+- Aplikace na míru: propojení nesourodých aplikací nebo nový systém podle potřeb klienta.
+- Mobilní aplikace: iOS a Android aplikace pro zákazníky nebo interní tým.
+
+## Technologie
+
+n8n, Make.com, Claude API, OpenAI / ChatGPT, Gemini, React, Vite, Tailwind, Node.js, NestJS, Python, PHP, Flutter, MySQL, PostgreSQL + PostGIS, SQLite, GitHub Actions, ČÚZK REST API.
+
+## Kontakt
+
+- Ondřej Meier, Business Automation Lead: ondrej@ondrejmeier.cz, +420 739 273 337
+- Jan Kopecký, Senior Developer: kopecky@automateam.cz, +420 702 186 995
+- Web: https://www.automateam.cz/
+
+## Firma
+
+Automateam s.r.o., Náchodská 24, Poříčí, 541 03 Trutnov, IČO: 23453869
